@@ -1,2 +1,1 @@
-# Sneakers-heaven-
-This is for sneaker lovers
+https://github.com/fotalassinha124-a11y/Sneakers-heaven-.git
